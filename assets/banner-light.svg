@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">$project-session — T3 Code Persona Orchestration</title>
+  <desc id="desc">Minimal geometric banner showing a single goal branching into role threads and delegated tasks and converging at an approval gate.</desc>
+
+  <!-- Subtle card surface -->
+  <rect x="1" y="1" width="798" height="178" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <!-- Subtle dot grid on right edge for quiet technical texture -->
+  <g fill="#cbd5e1" opacity="0.55">
+    <circle cx="724" cy="42" r="1.5" /><circle cx="744" cy="42" r="1.5" /><circle cx="764" cy="42" r="1.5" />
+    <circle cx="724" cy="62" r="1.5" /><circle cx="744" cy="62" r="1.5" /><circle cx="764" cy="62" r="1.5" />
+    <circle cx="724" cy="82" r="1.5" /><circle cx="744" cy="82" r="1.5" /><circle cx="764" cy="82" r="1.5" />
+    <circle cx="744" cy="102" r="1.5" /><circle cx="764" cy="102" r="1.5" />
+    <circle cx="764" cy="122" r="1.5" />
+  </g>
+
+  <!-- Minimal orchestration mark: Goal -> Role Threads & Delegated Task -> Approval Gate -->
+  <g transform="translate(52, 42)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Connecting paths -->
+    <path d="M 16 48 C 36 48, 36 16, 62 16" stroke="#94a3b8" stroke-width="2" />
+    <path d="M 16 48 L 62 48" stroke="#2563eb" stroke-width="2.2" />
+    <path d="M 16 48 C 36 48, 36 80, 62 80" stroke="#94a3b8" stroke-width="2" />
+
+    <path d="M 62 16 C 84 16, 84 48, 102 48" stroke="#94a3b8" stroke-width="2" />
+    <path d="M 62 48 L 102 48" stroke="#2563eb" stroke-width="2.2" />
+    <path d="M 62 80 C 84 80, 84 48, 102 48" stroke="#94a3b8" stroke-width="2" />
+
+    <!-- Goal node (input) -->
+    <circle cx="14" cy="48" r="11" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+    <circle cx="14" cy="48" r="4" fill="#2563eb" />
+
+    <!-- Role thread nodes (top & bottom) -->
+    <circle cx="62" cy="16" r="6.5" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+    <circle cx="62" cy="80" r="6.5" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+
+    <!-- Delegated task node (center, isolated square) -->
+    <rect x="55.5" y="41.5" width="13" height="13" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+
+    <!-- Approval gate (diamond checkpoint) -->
+    <polygon points="112,37 123,48 112,59 101,48" fill="#f0fdf4" stroke="#16a34a" stroke-width="2" />
+    <circle cx="112" cy="48" r="2.8" fill="#16a34a" />
+  </g>
+
+  <!-- Vertical hairline divider -->
+  <line x1="204" y1="44" x2="204" y2="136" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <!-- Typography -->
+  <g transform="translate(232, 0)">
+    <text x="0" y="84" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#0f172a">
+      <tspan fill="#2563eb">$</tspan>project-session
+    </text>
+    <text x="2" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#475569">
+      Goal-scoped persona orchestration for T3 Code
+    </text>
+    <text x="2" y="138" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#64748b">
+      role threads  ·  isolated worktree tasks  ·  approval gates
+    </text>
+  </g>
+</svg>

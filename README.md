@@ -1,5 +1,11 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img src="assets/banner-light.svg" alt="$project-session — T3 Code Persona Orchestration" width="760" />
+</picture>
+
 # T3 Code 프로젝트 세션 (`$project-session`)
 
 하나의 목표 작업을 **페르소나**별 **역할 스레드**와 **위임 작업**으로 조율하는 T3 Code 오케스트레이션 스킬  
@@ -10,7 +16,7 @@ Goal-scoped multi-agent orchestration skill for **T3 Code** with persona role th
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-64748b.svg?style=flat-square)](package.json)
 [![T3 Code Skill](https://img.shields.io/badge/T3_Code_Skill-%24project--session-0f172a.svg?style=flat-square)](skills/project-session/SKILL.md)
 
-[English Quick Start](#english-quick-start) · [빠른 설치](#빠른-설치) · [동작 구조](#동작-구조) · [기본 구성](#기본-구성) · [커스텀 확장](#커스텀-확장) · [참고 문서](#참고-문서)
+[English Quick Start](#english-quick-start) · [왜 $project-session인가?](#왜-project-session인가) · [빠른 설치](#빠른-설치) · [동작 구조](#동작-구조) · [기본 구성](#기본-구성) · [기여하기](#기여하기-contributing)
 
 </div>
 
@@ -18,7 +24,7 @@ Goal-scoped multi-agent orchestration skill for **T3 Code** with persona role th
 
 ## English Quick Start
 
-A goal-scoped multi-agent orchestration skill for **T3 Code** that coordinates persona-based role threads (`planner`, `architect`, `builder`, `reviewer`) and isolated delegated tasks (`worktree` / fresh context) using reusable team presets (`idea-to-ship`, `bugfix`, `wayfinder`), inspired by Matt Pocock's [`mattpocock/skills`](https://github.com/mattpocock/skills) workflow.
+A goal-scoped multi-agent orchestration skill for **T3 Code** that keeps long-running work clean by separating persona **role threads** (`planner`, `architect`, `builder`, `reviewer`) from isolated **delegated tasks** (`worktree` / fresh context). Instead of copy-pasting prompts or letting agents edit unchecked, it uses reusable Markdown **team presets** (`idea-to-ship`, `bugfix`, `wayfinder`), file-based handoffs (`.scratch/<session>/session.md`), and two explicit **approval gates**—inspired by Matt Pocock's [`mattpocock/skills`](https://github.com/mattpocock/skills) workflow.
 
 ```bash
 # 1. Install prerequisite workflow skills (MIT, by Matt Pocock)
@@ -30,6 +36,19 @@ npx skills add LEESEOBAEK/t3-code-project-session
 
 Then run `$project-session <your goal>` in T3 Code. Definitions merge with 3-tier precedence (`bundled → ~/.agents/ → <project>/.agents/`).  
 For the full specification and schemas, see [docs/spec.md](docs/spec.md) and [schemas-and-warnings.md](skills/project-session/references/schemas-and-warnings.md).
+
+---
+
+## 왜 `$project-session`인가?
+
+T3 Code에서 큰 작업을 단일 채팅 스레드 하나로 진행할 때 자주 겪는 문제를 구조적으로 해결합니다.
+
+| 기존 방식 (Before) | `$project-session` 적용 후 (After) |
+| --- | --- |
+| 단일 스레드에서 기획·구현·검토를 이어가다 컨텍스트가 오염됨 | 판단이 필요한 역할은 **역할 스레드**로 분리하고, 구현 티켓은 새 컨텍스트/`worktree` **위임 작업**으로 격리 |
+| 매번 역할 프롬프트와 작업 규칙을 복붙해서 반복 설명함 | 3단계 레지스트리(`bundled → global → project`) 기반 마크다운 **페르소나**·**팀 프리셋**으로 즉시 재사용 |
+| AI가 확인 없이 코드를 끝까지 수정해 버려 되돌리기 부담스러움 | 코드 작성 전·최종 종료 전 **2단계 확인 지점(Approval Gate)**에서 멈추고 사용자 승인을 받음 |
+| 스레드 간 맥락을 옮기기 위해 긴 대화 내역을 수동 복사함 | `.scratch/<세션-이름>/session.md`(**세션 기록서**)와 산출물 파일 경로로 간결하게 핸드오프 |
 
 ---
 
@@ -235,4 +254,24 @@ npm run check
 | [docs/adr/](docs/adr/README.md) | 핵심 아키텍처 설계 결정 기록 (ADR 0001~0003) |
 | [schemas-and-warnings.md](skills/project-session/references/schemas-and-warnings.md) | 페르소나·팀 프리셋 마크다운 스키마, 부트스트랩 양식, 주의 경고 코드표 |
 | [CODING_STANDARDS.md](CODING_STANDARDS.md) | 코드 리뷰 판단 기준 (용어 일관성, 확인 지점, 컨텍스트 위생) |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | 새 페르소나·팀 프리셋 3단계 기여 가이드 및 이슈 템플릿 안내 |
 | [LICENSE](LICENSE) | MIT 라이선스 |
+
+## 기여하기 (Contributing)
+
+코드 수정 없이 **마크다운 파일 1개**만으로도 새로운 **페르소나**(예: 보안 감사관, UI 디자이너, QA)나 **팀 프리셋**을 PR로 공유할 수 있습니다.
+
+- 자세한 3단계 기여 절차(파일 작성 → `npm run sync` & `npm run check` → PR 제출)는 [CONTRIBUTING.md](CONTRIBUTING.md)를 참고해 주세요.
+- 버그 제보나 새 역할 아이디어 제안은 [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) 템플릿으로 등록할 수 있습니다.
+
+## 프로토타입 로드맵 (Roadmap)
+
+- [x] 기본 **페르소나** 4종(`planner`, `architect`, `builder`, `reviewer`) 및 **팀 프리셋** 3종(`idea-to-ship`, `bugfix`, `wayfinder`)
+- [x] 3단계 우선순위 레지스트리(`bundled → global → project`) 및 무의존성 검증기(`npm run check`)
+- [ ] 커뮤니티 **페르소나**·**팀 프리셋** 사례 확장 (보안 감사, UI 설계, QA 등)
+- [ ] 실제 T3 Code 실행 화면 스크린샷 및 짧은 워크플로 데모 추가
+- [ ] 프로젝트별 검증 훅 및 프리셋 적합성 경고 규칙 고도화
+
+## 감사의 글 (Credits)
+
+이 프로젝트의 워크플로 구성과 스킬 연계 설계는 Matt Pocock의 [`mattpocock/skills`](https://github.com/mattpocock/skills) (MIT License)에서 영감을 받았습니다.
