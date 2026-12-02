@@ -1,0 +1,15 @@
+# Local session artifacts and scratch notes
+.scratch/
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and environment files
+*.log
+.env
+.env.*

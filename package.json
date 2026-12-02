@@ -1,0 +1,10 @@
+{
+  "name": "t3-code-project-session",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/validator.test.mjs",
+    "sync": "node scripts/sync-global.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}
