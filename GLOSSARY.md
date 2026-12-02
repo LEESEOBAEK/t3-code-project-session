@@ -1,3 +1,5 @@
+[← README](README.md) · [전체 명세](docs/spec.md) · [ADR 목록](docs/adr/README.md)
+
 # T3 Code Persona Orchestration
 
 T3 Code 위에서 역할별 페르소나를 스레드에 배정해 하나의 목표 작업을 함께 진행하는 오케스트레이션 도메인.

@@ -1,3 +1,5 @@
+[← README](../../README.md) · [ADR 목록](README.md) · [전체 명세](../spec.md)
+
 # Matt Pocock 작업 순서 기반 프리셋 및 파일 기반 확장 구조
 
 Status: accepted
@@ -14,3 +16,7 @@ Status: accepted
 - 각 페르소나 파일은 `skills:` 목록을 선언해 코디네이터가 역할 스레드 부트스트랩 시 필수 스킬을 주입할 수 있다.
 - 개발자 단계는 티켓마다 새 컨텍스트(`freshContext: true` 또는 `worktree` 위임 작업)로 실행한다.
 - 사용자가 선택한 프리셋·역할·스킬이 현재 작업 성격과 맞지 않을 때 코디네이터는 진행 전 주의 경고를 띄우고 대안을 제안한다.
+
+---
+
+[← 이전: ADR-0002](0002-file-based-session-handoff.md) · [ADR 목록](README.md)

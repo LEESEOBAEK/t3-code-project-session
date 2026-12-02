@@ -1,3 +1,5 @@
+[← README](../../README.md) · [ADR 목록](README.md) · [전체 명세](../spec.md)
+
 # 스레드 간 결과 전달에 파일 기반 세션 폴더 사용
 
 Status: accepted
@@ -12,3 +14,7 @@ Status: accepted
 
 - 각 페르소나는 작업을 마칠 때 정해진 경로에 결론 문서를 저장하고, 코디네이터는 그 파일 경로와 짧은 요약만 다음 역할에 전달한다.
 - 사용자는 세션 진행 중이나 종료 후에도 `.scratch/<세션-이름>/` 폴더만 열어 전체 흐름과 최종 산출물을 한눈에 확인할 수 있다.
+
+---
+
+[← 이전: ADR-0001](0001-hybrid-goal-scoped-sessions.md) · [ADR 목록](README.md) · [다음: ADR-0003 →](0003-matt-pocock-workflow-and-extensible-registry.md)

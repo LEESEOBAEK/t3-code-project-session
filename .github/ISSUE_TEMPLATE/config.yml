@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 전체 명세 (Specification)
+    url: https://github.com/LEESEOBAEK/t3-code-project-session/blob/main/docs/spec.md
+    about: 프로젝트 세션 전체 명세와 3단계 우선순위 구조를 확인합니다.
+  - name: 스키마 및 주의 경고 코드표 (Schemas & Warnings)
+    url: https://github.com/LEESEOBAEK/t3-code-project-session/blob/main/skills/project-session/references/schemas-and-warnings.md
+    about: 커스텀 페르소나·팀 프리셋 작성 규격과 경고 코드를 확인합니다.

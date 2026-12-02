@@ -1,3 +1,5 @@
+[← README](../../README.md) · [ADR 목록](README.md) · [전체 명세](../spec.md)
+
 # 목표 단위 세션과 혼합형 실행 모델 채택
 
 Status: accepted
@@ -14,3 +16,7 @@ Status: accepted
 
 - 세션마다 공용 작업 폴더에 참여 스레드 목록과 산출물 경로를 기록해야 한다.
 - 코디네이터는 작업 성격에 따라 역할 스레드 호출과 위임 작업 실행을 구분해서 사용한다.
+
+---
+
+[ADR 목록](README.md) · [다음: ADR-0002 →](0002-file-based-session-handoff.md)

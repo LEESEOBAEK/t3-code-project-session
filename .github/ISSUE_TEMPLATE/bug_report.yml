@@ -1,0 +1,38 @@
+name: 버그 제보 / Bug Report
+description: 코디네이터($project-session), 레지스트리, 검증기 동작 오류를 제보합니다.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 문제 요약 / Summary
+      description: 어떤 상황에서 어떤 문제가 발생했는지 간단히 적어 주세요.
+      placeholder: 예) 프로젝트 로컬 .agents/personas/ 덮어쓰기가 반영되지 않습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 재현 방법 / Steps to Reproduce
+      description: 실행한 명령이나 T3 Code 입력 예시를 순서대로 적어 주세요.
+      placeholder: |
+        1. `$project-session ...` 실행
+        2. `node scripts/project-session-validator.mjs validate` 실행
+        3. 발생한 결과
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대 동작 / Expected Behavior
+      description: 원래 어떻게 동작해야 하는지 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 실행 환경 및 검증 출력 / Environment & Validator Output
+      description: OS, Node.js 버전, 설치 방식(npx skills / git clone), `npm run check` 또는 검증기 출력(개인 경로·토큰 제외)을 첨부해 주세요.
+      render: shell

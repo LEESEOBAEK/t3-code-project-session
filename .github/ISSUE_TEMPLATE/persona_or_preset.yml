@@ -1,0 +1,35 @@
+name: 페르소나 · 팀 프리셋 제안 / Persona or Preset Proposal
+description: 새로운 기본 페르소나, 팀 프리셋, 또는 워크플로 개선을 제안합니다.
+title: "[Proposal]: "
+labels:
+  - enhancement
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 제안 유형 / Proposal Type
+      options:
+        - 새 페르소나 (Persona)
+        - 새 팀 프리셋 (Team Preset)
+        - 기존 페르소나·프리셋 개선
+        - 문서·UX 개선
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: 대상 작업 및 필요성 / Target Use Case
+      description: 어떤 작업(fit_for)에 쓰이며, 기존 기본 구성(idea-to-ship, bugfix, wayfinder)으로 해결하기 어려운 점을 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: 제안 구성 / Proposed Structure
+      description: 실행 방식(역할 스레드 / 위임 작업), 사용 스킬, 확인 지점(Approval Gate) 배치를 적어 주세요.
+      placeholder: |
+        - 페르소나: ui-designer (역할 스레드, skills: [frontend-design])
+        - 확인 지점 1: 설계 확정 후 구현 전
+        - 확인 지점 2: 검토 통과 후 세션 종료 전
+    validations:
+      required: true

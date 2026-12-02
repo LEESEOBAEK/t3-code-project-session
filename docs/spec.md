@@ -1,3 +1,5 @@
+[← README](../README.md) · [용어집](../GLOSSARY.md) · [ADR 목록](adr/README.md) · [스키마·주의 경고 기준](../skills/project-session/references/schemas-and-warnings.md)
+
 # 프로젝트 세션 페르소나 오케스트레이션 명세
 
 ## Problem Statement
@@ -65,4 +67,4 @@
 
 ## Further Notes
 
-- 용어 일관성은 [GLOSSARY.md](../GLOSSARY.md)를 따르며, 핵심 설계 배경은 [docs/adr/](adr/)의 ADR 0001~0003에 기록되어 있다.
+- 용어 일관성은 [GLOSSARY.md](../GLOSSARY.md)를 따르며, 핵심 설계 배경은 [docs/adr/](adr/README.md)의 ADR 0001~0003에 기록되어 있다.

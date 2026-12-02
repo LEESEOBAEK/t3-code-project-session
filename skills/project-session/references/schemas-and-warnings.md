@@ -4,7 +4,7 @@
 
 ## 1. 페르소나 마크다운 스키마
 
-저장 경로: 공용 `~/.agents/personas/<name>.md` 또는 프로젝트 로컬 `.agents/personas/<name>.md` (로컬 우선).
+저장 경로 (3단계 우선순위): 번들 기본값 `skills/project-session/personas/<name>.md` → 전역 `~/.agents/personas/<name>.md` → 프로젝트 로컬 `.agents/personas/<name>.md` (뒤 계층 우선).
 
 ```markdown
 ---
@@ -34,7 +34,7 @@ skills:
 
 ## 2. 팀 프리셋 마크다운 스키마
 
-저장 경로: 공용 `~/.agents/presets/<name>.md` 또는 프로젝트 로컬 `.agents/presets/<name>.md` (로컬 우선).
+저장 경로 (3단계 우선순위): 번들 기본값 `skills/project-session/presets/<name>.md` → 전역 `~/.agents/presets/<name>.md` → 프로젝트 로컬 `.agents/presets/<name>.md` (뒤 계층 우선).
 
 ```markdown
 ---
